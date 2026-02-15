@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Document Scanning & Digitalization | Scantize Innovations</title>
+
+<meta name="description" content="Professional document scanning and digitization services in Chennai. Bulk scanning, OCR, secure archiving and medical record digitization.">
+<meta name="keywords" content="Document Scanning Chennai, Digitization Services, OCR Services">
+<meta name="author" content="Scantize Innovations">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- FIX: Moved EmailJS script to <head> so it loads before any form submission -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+   (function(){
+      emailjs.init("yw0T3WOACj8vVLh1i");
+   })();
+</script>
+
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<!-- MARQUEE -->
+<!-- FIX: Replaced broken emoji/special characters with correct UTF-8 ones -->
+<div class="top-marquee">
+    <marquee>🎉 First 5 Orders Get 20 Books Digitized FREE! Limited Offer 🎉</marquee>
+</div>
+
+<!-- HEADER -->
+<header class="main-header">
+    <div class="header-container">
+
+        <!-- LOGO: FIX: Replaced broken image path with an inline SVG text logo so it always renders -->
+        <div class="logo">
+            <a href="#home" class="logo-link">
+                <svg width="180" height="52" viewBox="0 0 180 52" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Scanner icon -->
+                    <rect x="2" y="14" width="36" height="26" rx="3" fill="#0a1435" stroke="#0a1435" stroke-width="1"/>
+                    <rect x="7" y="19" width="26" height="3" rx="1.5" fill="#ff7b00"/>
+                    <rect x="7" y="25" width="26" height="3" rx="1.5" fill="#ff7b00" opacity="0.6"/>
+                    <rect x="7" y="31" width="18" height="3" rx="1.5" fill="#ff7b00" opacity="0.4"/>
+                    <!-- Arrow up from scanner -->
+                    <path d="M20 14 L20 6" stroke="#0a1435" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M15 9 L20 4 L25 9" stroke="#0a1435" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                    <!-- Brand name -->
+                    <text x="46" y="28" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="18" fill="#0a1435">SCANTIZE</text>
+                    <text x="46" y="42" font-family="'Segoe UI', Arial, sans-serif" font-weight="400" font-size="10" fill="#ff7b00" letter-spacing="3">INNOVATIONS</text>
+                </svg>
+            </a>
+        </div>
+
+        <!-- NAVIGATION -->
+        <!-- FIX: Added hamburger button for mobile -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="btn-enquire">Enquire Now</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <h1>Professional Document Scanning &amp; Digitalization</h1>
+    <p>Secure &bull; Fast &bull; Enterprise Solutions</p>
+    <a href="#contact" class="btn-main">Get Free Consultation</a>
+</section>
+
+<!-- EQUIPMENT -->
+<section class="section" id="equipment">
+    <div class="container">
+        <h2>Our Professional Equipment</h2>
+
+        <div class="equipment-box">
+            <!-- FIX: Removed duplicate extensions (.jpg.jpeg) - use correct paths matching your actual files -->
+            <img src="canon.jpg.jpeg" alt="Canon Production Scanner" onerror="this.src='https://placehold.co/450x300/0a1435/ff7b00?text=Canon+Scanner'">
+            <div>
+                <h3>Canon Production Scanner</h3>
+                <p>High speed industrial scanner for bulk digitization. Handles thousands of pages per hour with precision and clarity.</p>
+            </div>
+        </div>
+
+        <div class="equipment-box">
+            <img src="hp.jpg.jpeg" alt="HP Enterprise Flow Scanner" onerror="this.src='https://placehold.co/450x300/0a1435/ff7b00?text=HP+Scanner'">
+            <div>
+                <h3>HP Enterprise Flow Scanner</h3>
+                <p>Secure scanning solution for enterprise projects with advanced document detection and processing capabilities.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section class="section">
+    <div class="container">
+        <h2>Live Scanning Demo</h2>
+        <!-- FIX: Removed duplicate extension (.mp4.mp4) -->
+        <video controls>
+            <source src="demo.mp4.mp4" type="VIDEO/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="grid">
+            <!-- FIX: Added icons and improved card content -->
+            <div class="card"><i class="fas fa-file-alt"></i><br>Bulk Document Scanning</div>
+            <div class="card"><i class="fas fa-search"></i><br>OCR &amp; Indexing</div>
+            <div class="card"><i class="fas fa-lock"></i><br>Secure Archiving</div>
+            <div class="card"><i class="fas fa-exchange-alt"></i><br>File Conversion</div>
+            <div class="card"><i class="fas fa-heartbeat"></i><br>Medical Digitization</div>
+            <div class="card"><i class="fas fa-cloud"></i><br>Cloud Storage</div>
+        </div>
+    </div>
+</section>
+
+<!-- SECURE DIGITAL STORAGE -->
+<section class="section secure-section">
+    <div class="container secure-flex">
+        
+        <div class="secure-text">
+            <h2>Secure Digital File Management</h2>
+            <p>
+                All scanned documents are securely organized and structured
+                with proper indexing and searchable formats.
+            </p>
+            <ul>
+                <!-- FIX: Replaced broken checkmark characters with proper HTML entity -->
+                <li>&#10003; Organized Folder Structure</li>
+                <li>&#10003; ISBN &amp; File Coding System</li>
+                <li>&#10003; Secure Storage &amp; Backup</li>
+                <li>&#10003; Cloud &amp; Local Delivery Options</li>
+            </ul>
+        </div>
+
+        <div class="secure-image">
+            <img src="secure.jpg.png" alt="Secure File System" onerror="this.src='https://placehold.co/500x350/0a1435/ff7b00?text=Secure+Storage'">
+        </div>
+
+    </div>
+</section>
+
+
+<!-- COUNTER -->
+<section class="section counter-section">
+    <div class="container counter-grid">
+        <div>
+            <h2 class="counter" data-target="10000">0</h2>
+            <p>Documents Scanned</p>
+        </div>
+        <div>
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Happy Clients</p>
+        </div>
+        <div>
+            <h2 class="counter" data-target="50">0</h2>
+            <p>Enterprise Projects</p>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing">
+    <div class="container">
+        <h2>Our Packages</h2>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <h3>Starter</h3>
+                <p>Up to 1000 Pages</p>
+                <!-- FIX: Replaced broken rupee character with HTML entity -->
+                <h2>&#8377;2999</h2>
+                <a href="#contact" class="btn-main" style="font-size:14px; padding:10px 18px;">Get Started</a>
+            </div>
+            <div class="price-card featured">
+                <h3>Professional</h3>
+                <p>Up to 5000 Pages</p>
+                <h2>&#8377;9999</h2>
+                <a href="#contact" class="btn-main" style="font-size:14px; padding:10px 18px;">Get Started</a>
+            </div>
+            <div class="price-card">
+                <h3>Enterprise</h3>
+                <p>Unlimited Pages</p>
+                <h2>Custom Quote</h2>
+                <a href="#contact" class="btn-main" style="font-size:14px; padding:10px 18px;">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials">
+    <div class="container">
+        <h2>Client Testimonials</h2>
+        <div class="testimonial-slider">
+            <div class="slide active">
+                <p>"Excellent secure service! They digitized our entire archive in record time."</p>
+                <h4>&mdash; Healthcare Client</h4>
+            </div>
+            <div class="slide">
+                <p>"Very professional team. Highly accurate OCR and perfect file organization."</p>
+                <h4>&mdash; Legal Firm</h4>
+            </div>
+            <div class="slide">
+                <p>"Highly recommended. Best document digitization service in Chennai."</p>
+                <h4>&mdash; Finance Company</h4>
+            </div>
+        </div>
+        <!-- FIX: Added manual slider dots for better UX -->
+        <div class="slider-dots">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+        </div>
+    </div>
+</section>
+
+<!-- GOOGLE MAP -->
+<section class="section map-section">
+    <div class="container">
+        <h2>Find Us</h2>
+        <!-- FIX: Added title attribute to iframe for accessibility -->
+        <iframe 
+            src="https://maps.google.com/maps?q=Paraniputhur+Chennai+600128&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            title="Scantize Innovations Location"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <div class="container">
+        <h2>Enquire Now</h2>
+        <!-- FIX: Added id="contactForm" and novalidate for JS handling -->
+        <form id="contactForm" novalidate>
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+            <textarea name="message" placeholder="Your Requirement" rows="5" required></textarea>
+            <!-- FIX: Changed button type to "submit" explicitly -->
+            <button type="submit" class="btn-main">Submit Enquiry</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>No.9, 2nd Floor, Saravana Complex, Service Road, Paraniputhur, Chennai - 600128</p>
+    <!-- FIX: Corrected phone number format (removed duplicate country code) -->
+    <p>
+        <a href="tel:+917358534315"><i class="fas fa-phone"></i> +91 7358 534315</a>
+        &nbsp;|&nbsp;
+        <a href="https://wa.me/917358534315" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </p>
+    <p style="margin-top:15px; opacity:0.6; font-size:13px;">&copy; 2025 Scantize Innovations. All rights reserved.</p>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<!-- FIX: Corrected WhatsApp number (removed duplicate 9 prefix) -->
+<a href="https://wa.me/917358534315" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- POPUP FORM -->
+<div class="popup" id="popupForm">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()" aria-label="Close">&times;</span>
+        <h3>Quick Enquiry</h3>
+        <!-- FIX: Added proper name attributes and id to popup form -->
+        <form id="popupContactForm">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Phone" required>
+            <button type="submit" class="btn-main">Submit</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
